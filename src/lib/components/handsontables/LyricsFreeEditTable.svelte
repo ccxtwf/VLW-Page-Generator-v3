@@ -7,7 +7,6 @@
 
   import Song from "../../models/Song.svelte.js";
   import LyricRow from "../../models/children/LyricsRow.svelte";
-  import type { ILyricsRow } from "../../models/schema.js";
   import { HANDSONTABLE_LICENSE_KEY } from "../../../config";
   import {
     addColumnsAtIndexToTheLeftToToggle,
