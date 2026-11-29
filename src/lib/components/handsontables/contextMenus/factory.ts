@@ -110,8 +110,9 @@ export const renderMarkupContextMenuItem: ContextMenuFactory = ({
   return {
     name,
     hidden(this: HotInstance) {
-      const { from: { col: fromCol = null } = {}, to: { col: toCol = null } = {} } =
-        (this.getSelectedRange() || [{}])[0];
+      const { from: { col: fromCol = null } = {}, to: { col: toCol = null } = {} } = (
+        this.getSelectedRange() || [{}]
+      )[0];
       if (fromCol !== colId || toCol !== colId) {
         return true;
       }
@@ -147,8 +148,9 @@ const rxMatchItalicised =
 const rxMatchItalicisedCss = /font-style\s*:\s*italic\b\s*;*/;
 
 function getSelectedRows(hot: HotInstance) {
-  const { from: { row: fromRow = null } = {}, to: { row: toRow = null } = {} } =
-    (hot.getSelectedRange() || [{}])[0];
+  const { from: { row: fromRow = null } = {}, to: { row: toRow = null } = {} } = (
+    hot.getSelectedRange() || [{}]
+  )[0];
   if (fromRow === null || toRow === null) {
     return [];
   }
@@ -221,9 +223,9 @@ const shouldHideLyricsFormattingOption = (
  */
 const addLyricsRowsStyling = (customStyle: string) => {
   return function (this: HotInstance, _key: string, selection: unknown[], _clickEvent: MouseEvent) {
-    const { start: { row: fromRow = null } = {}, end: { row: toRow = null } = {} } = (selection || [
-      {},
-    ])[0] as ContextMenuSelection;
+    const { start: { row: fromRow = null } = {}, end: { row: toRow = null } = {} } = (
+      selection || [{}]
+    )[0] as ContextMenuSelection;
     if (fromRow === null || toRow === null) {
       return;
     }
@@ -254,9 +256,9 @@ const addLyricsRowsStyling = (customStyle: string) => {
  */
 const removeLyricsRowStyling = (rowInlineCss: RegExp, cellWikitextMarkup: RegExp) => {
   return function (this: HotInstance, _key: string, selection: unknown[], _clickEvent: MouseEvent) {
-    const { start: { row: fromRow = null } = {}, end: { row: toRow = null } = {} } = (selection || [
-      {},
-    ])[0] as ContextMenuSelection;
+    const { start: { row: fromRow = null } = {}, end: { row: toRow = null } = {} } = (
+      selection || [{}]
+    )[0] as ContextMenuSelection;
     if (fromRow === null || toRow === null) {
       return;
     }
