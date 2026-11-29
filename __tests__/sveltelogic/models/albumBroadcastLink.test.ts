@@ -99,9 +99,53 @@ describe("test state management logic for AlbumBroadcastLink", () => {
       },
     },
     {
-      d: "SoundCloud Crossfade",
+      d: "Apple Music Embed ID",
       i: {
         idx: 6,
+        paramKey: "ap-embed",
+        url: "https://music.apple.com/us/album/1029360239",
+      },
+      o: {
+        __computed: { isValid: true, embedid: "1029360239" },
+      },
+    },
+    {
+      d: "Apple Music Embed ID",
+      i: {
+        idx: 6,
+        paramKey: "ap-embed",
+        url: "https://music.apple.com/us/album/tiara/1029360239",
+      },
+      o: {
+        __computed: { isValid: true, embedid: "1029360239" },
+      },
+    },
+    {
+      d: "Apple Music Embed ID",
+      i: {
+        idx: 6,
+        paramKey: "ap-embed",
+        url: "https://music.apple.com/album/tiara/1029360239",
+      },
+      o: {
+        __computed: { isValid: true, embedid: "1029360239" },
+      },
+    },
+    {
+      d: "Apple Music Embed ID",
+      i: {
+        idx: 6,
+        paramKey: "ap-embed",
+        url: "https://music.apple.com/album/1029360239",
+      },
+      o: {
+        __computed: { isValid: true, embedid: "1029360239" },
+      },
+    },
+    {
+      d: "SoundCloud Crossfade",
+      i: {
+        idx: 7,
         paramKey: "sc-xfade",
         url: "https://soundcloud.com/Comic-and-Cosmic",
       },
