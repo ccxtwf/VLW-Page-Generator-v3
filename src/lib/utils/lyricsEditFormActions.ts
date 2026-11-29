@@ -47,12 +47,12 @@ export function parseLyrics(rxResults: RegExpMatchArray): {
         break;
       }
       const msh = cellContents.match(
-        /^\s*(\{\{(?:[Tt]emplate:|)[Ss]hared(?:\s*\|\s*(?<colspan>\d+)\s*|\s*)\}\}|colspan=\s*(?:["']|)\s*(?<colspan>\d+)\s*(?:["']|)[^\n]*?\|)\s*/,
+        /^\s*(\{\{(?:[Tt]emplate:|)[Ss]hared(?:\s*\|\s*(?<tcolspan>\d+)\s*|\s*)\}\}|colspan=\s*(?:["']|)\s*(?<mcolspan>\d+)\s*(?:["']|)[^\n]*?\|)\s*/,
       );
       if (msh) {
         let repeat = nColumns - a.length;
-        if (msh.groups!.colspan) {
-          repeat = Math.min(repeat, +msh.groups!.colspan);
+        if (msh.groups!.tcolspan || msh.groups!.mcolspan) {
+          repeat = Math.min(repeat, +(msh.groups!.tcolspan || msh.groups!.mcolspan));
         }
         cellContents = cellContents.replace(msh[0], "");
         a.push(...Array(repeat).fill(cellContents));
