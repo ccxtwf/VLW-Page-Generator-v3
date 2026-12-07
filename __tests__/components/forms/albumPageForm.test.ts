@@ -262,6 +262,11 @@ describe("albumPageForm - state should be bounded correctly", () => {
       paramKey: "bc-embed",
     },
     {
+      id: "Apple Music Album ID",
+      url: "1096588417",
+      paramKey: "ap-embed",
+    },
+    {
       id: "SoundCloud Crossfade",
       url: "https://soundcloud.com/Comic-and-Cosmic",
       paramKey: "sc-xfade",
