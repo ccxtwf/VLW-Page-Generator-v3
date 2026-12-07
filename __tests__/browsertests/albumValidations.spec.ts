@@ -544,6 +544,10 @@ test.describe("Album page generator tests", async () => {
         value: "invalid-url",
       },
       {
+        label: "Apple Music Album ID",
+        value: "invalid-url",
+      },
+      {
         label: "SoundCloud Crossfade",
         value: "invalid-url",
       },

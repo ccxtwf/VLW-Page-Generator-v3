@@ -44,6 +44,12 @@ export const ALBUM_STREAMING_LINKS: AlbumStreamingLink[] = [
     iconUrl: "/assets/Favicon-bc.png",
   },
   {
+    paramKey: "ap-embed",
+    regex: /^https?:\/\/music\.apple\.com\/(?:.*?\/|)album\/(?:.*?\/|)(?<embedid>\d+)$/,
+    placeholder: "https://music.apple.com/en/album/1029360239",
+    iconUrl: "/assets/Favicon-ap.png",
+  },
+  {
     paramKey: "sc-xfade",
     regex: /^(?<embedid>https?:\/\/soundcloud\.com\/.*)$/,
     placeholder: "https://soundcloud.com/**************",

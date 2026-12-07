@@ -23,6 +23,14 @@ body {
   color: var(--color-info);
 }
 
+/* Render non-whitelisted styles */
+.disallowed-style {
+  color: var(--color-error);
+  text-decoration: line-through;
+  font-style: italic;
+  font-weight: 600;
+}
+
 /* theme toggle */
 .lyrics-theme-toggle.theme-toggled .sun-icon,
 .lyrics-theme-toggle .moon-icon {

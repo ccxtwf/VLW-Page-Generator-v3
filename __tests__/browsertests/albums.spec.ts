@@ -688,6 +688,10 @@ test.describe("Album page generator tests", async () => {
           value: "1234567890",
         },
         {
+          label: "Apple Music Album ID",
+          value: "https://music.apple.com/us/album/tiara/1029360239",
+        },
+        {
           label: "SoundCloud Crossfade",
           value: "https://soundcloud.com/wanderful-opportunity/wan-opo-vol-08_crossfade",
         },
@@ -732,6 +736,7 @@ test.describe("Album page generator tests", async () => {
 |sp-embed = 0alAqCK9UfmE4o0cIpKDeo
 |yt-playlist = OLAK5uy_mlF1GayzzkIWAHcGFs-00ZBbZezi4c9A0
 |bc-embed = 1234567890
+|ap-embed = 1029360239
 |sc-xfade = https://soundcloud.com/wanderful-opportunity/wan-opo-vol-08_crossfade
 
 |color = #474747; color:#cccccc
