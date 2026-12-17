@@ -484,9 +484,14 @@ export async function fetchDataFromVocaDb(
     }
 
     // Is producer
-    let roles = artist.roles.split(", ");
-    roles = roles.map((el) => convertArtistRole(el as VdbArtistRole) || "other");
-    roles = [...new Set<string>(roles)];
+    const roles = (() => {
+      const s = new Set<string>(
+        artist.roles.split(", ").map((el) => convertArtistRole(el as VdbArtistRole) || "other"),
+      );
+      const vs = convertArtistRole(VdbArtistRole.vocalist)!;
+      if (s.has(vs)) s.delete(vs);
+      return [...s];
+    })();
     roles.sort((a, b) => {
       let aIdx = orderRolePriority.findIndex((val) => val === a);
       let bIdx = orderRolePriority.findIndex((val) => val === b);

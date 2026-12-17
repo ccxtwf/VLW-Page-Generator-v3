@@ -320,7 +320,7 @@ describe("fetchDataFromVocaDb - songs", () => {
       isAlbumOnly: false,
       isUnavailable: false,
       singers: "Reta and [[Fιφne]]\n<small>[[Kasane Teto (UTAU)]]</small>",
-      producers: "Reta (music, lyrics, arrangement, vocalist)\nぽけべる (illustration)",
+      producers: "Reta (music, lyrics, arrangement)\nぽけべる (illustration)",
       description: "",
       translator: "",
       isOfficialTranslation: false,
