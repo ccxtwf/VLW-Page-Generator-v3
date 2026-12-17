@@ -1,0 +1,148 @@
+{
+  "artists": [
+    {
+      "artist": {
+        "additionalNames": "れーた, ふりるれたす。",
+        "artistType": "Producer",
+        "deleted": false,
+        "id": 87690,
+        "name": "Reta",
+        "pictureMime": "image/jpeg",
+        "status": "Finished",
+        "version": 9
+      },
+      "categories": "Vocalist, Producer",
+      "effectiveRoles": "Arranger, Composer, Lyricist, Vocalist",
+      "id": 1040340,
+      "isCustomName": false,
+      "isSupport": false,
+      "name": "Reta",
+      "roles": "Arranger, Composer, Lyricist, Vocalist"
+    },
+    {
+      "artist": {
+        "additionalNames": "重音テト, 카사네 테토, 重音Teto",
+        "artistType": "UTAU",
+        "deleted": false,
+        "id": 116,
+        "name": "Kasane Teto",
+        "pictureMime": "image/png",
+        "releaseDate": "2008-04-13T00:00:00Z",
+        "status": "Locked",
+        "version": 58
+      },
+      "categories": "Vocalist",
+      "effectiveRoles": "Default",
+      "id": 1040341,
+      "isCustomName": false,
+      "isSupport": true,
+      "name": "Kasane Teto",
+      "roles": "Default"
+    },
+    {
+      "artist": {
+        "additionalNames": "ふりゅね, Furyune",
+        "artistType": "UTAU",
+        "deleted": false,
+        "id": 81576,
+        "name": "Fιφne",
+        "pictureMime": "image/png",
+        "releaseDate": "2020-06-04T00:00:00Z",
+        "status": "Finished",
+        "version": 15
+      },
+      "categories": "Vocalist",
+      "effectiveRoles": "Default",
+      "id": 1040342,
+      "isCustomName": false,
+      "isSupport": false,
+      "name": "Fιφne",
+      "roles": "Default"
+    },
+    {
+      "categories": "Illustrator",
+      "effectiveRoles": "Illustrator",
+      "id": 1040343,
+      "isCustomName": true,
+      "isSupport": false,
+      "name": "ぽけべる",
+      "roles": "Illustrator"
+    }
+  ],
+  "artistString": "Reta feat. Fιφne",
+  "createDate": "2022-01-25T13:10:50.87",
+  "defaultName": "ハレイロノート",
+  "defaultNameLanguage": "Japanese",
+  "favoritedTimes": 1,
+  "id": 380955,
+  "lengthSeconds": 253,
+  "name": "Hareiro note",
+  "names": [
+    {
+      "language": "Japanese",
+      "value": "ハレイロノート"
+    },
+    {
+      "language": "Romaji",
+      "value": "Hareiro note"
+    },
+    {
+      "language": "Unspecified",
+      "value": "after the rain"
+    }
+  ],
+  "publishDate": "2022-01-23T00:00:00Z",
+  "pvs": [
+    {
+      "author": "",
+      "disabled": true,
+      "id": 568919,
+      "length": 253,
+      "name": "【ふりるれたす。】ハレイロノート【original #1】",
+      "publishDate": "2022-01-23T00:00:00",
+      "pvId": "sm39937783",
+      "service": "NicoNicoDouga",
+      "pvType": "Original",
+      "thumbUrl": "",
+      "url": "http://www.nicovideo.jp/watch/sm39937783"
+    },
+    {
+      "author": "Reta",
+      "description": "はじめまして　『ふりるれたす。』です\nふりるれたす。初のオリジナル曲、Reta活動2周年記念投稿です。\n\n\nCredit(敬称略)\n\n▶Music, Lyric&Arrangement\n　Reta\n　https://twitter.com/Reta__nico\n\n▶Vocal\n　Fιφne×Reta (ふりるれたす。)\n　https://twitter.com/fr_unit\n\n▶Guest vocal\n　重音テト\n\n▶Mixing, Mastering\n　Reta\n　https://twitter.com/Reta__nico\n\n\n▶Illustration\n　ぽけべる\n　https://twitter.com/PONZU1212_\n\n▶Movie\n　Reta\n　https://twitter.com/Reta__nico\n\n▶Special Thanks to\n　海風太陽\n　https://www.youtube.com/channel/UCU0K9eGsqJnUhh4liKI7PlA\n　\n　アルセチカ\n　https://twitter.com/aruseee\n\n　あふたりふく\n　https://twitter.com/asterisk07281\n\n　灰咲雨音\n　水無月せりあ\n　フマル\n　生魚の鱗\n　ろーある\n　サドヤ\n　wama\n　吉田夜世\n　\n▶Based on \n『ソライロノート』\n『キミイロセカイ』\n『ユメイロナイト』(written by saika)\n『ナナイロのミライ』(written by Reta&saika)\n『ルリイロホライズン』\n『青い夏と周天花』\n『儚幻。』\n\n\n\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\n\nふりるれたす。とは...\n\nボーカルのFιφne(ふりゅね)とボーカルコンポーザーのReta(れーた)からなる\nUTAU×歌い手ボーカルユニット。\nボーカロイド曲のカバーやオリジナル曲を制作しています。\n\nTwitter→ https://twitter.com/fr_unit",
+      "disabled": false,
+      "id": 640453,
+      "length": 254,
+      "name": "【MV】ハレイロノート / Fιφne×Reta",
+      "publishDate": "2022-01-23T00:00:00",
+      "pvId": "m544PqWvnwY",
+      "service": "Youtube",
+      "pvType": "Original",
+      "thumbUrl": "https://i.ytimg.com/vi/m544PqWvnwY/default.jpg",
+      "url": "https://youtu.be/m544PqWvnwY"
+    }
+  ],
+  "pvServices": "Youtube",
+  "ratingScore": 3,
+  "songType": "Original",
+  "status": "Finished",
+  "version": 7,
+  "webLinks": [
+    {
+      "category": "Reference",
+      "description": "MikuWiki",
+      "disabled": false,
+      "id": 233757,
+      "url": "https://w.atwiki.jp/hmiku/pages/61165.html"
+    },
+    {
+      "category": "Reference",
+      "description": "UTAU Wiki (JP)",
+      "disabled": false,
+      "id": 233758,
+      "url": "https://w.atwiki.jp/utauuuta/pages/5381.html"
+    }
+  ],
+  "cultureCodes": [
+    "ja"
+  ]
+}

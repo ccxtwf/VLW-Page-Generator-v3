@@ -263,7 +263,7 @@ describe("albumPageForm - state should be bounded correctly", () => {
     },
     {
       id: "Apple Music Album ID",
-      url: "1096588417",
+      url: "https://music.apple.com/album/koinrokkabeibi/1096588417",
       paramKey: "ap-embed",
     },
     {
