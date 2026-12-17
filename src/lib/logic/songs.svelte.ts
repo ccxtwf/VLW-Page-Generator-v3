@@ -446,9 +446,18 @@ export async function fetchDataFromVocaDb(
 
   for (let artist of json.artists || []) {
     let addName: string = artist.name || "";
+    const artistCategories = artist.categories.split(", ");
+    if (
+      // Is circle
+      artistCategories.includes(VdbArtistCategory.circle) ||
+      artistCategories.includes(VdbArtistCategory.label)
+    ) {
+      circles.push(addName);
+      continue;
+    }
     if (
       // Is singer
-      artist.categories === VdbArtistCategory.vocalist
+      artistCategories.includes(VdbArtistCategory.vocalist)
     ) {
       if (
         artist.artist &&
@@ -467,24 +476,23 @@ export async function fetchDataFromVocaDb(
       } else {
         mainSingers.push(addName);
       }
-    } else if (
-      // Is circle
-      artist.categories === VdbArtistCategory.circle ||
-      artist.categories === VdbArtistCategory.label
-    ) {
-      circles.push(addName);
-    } else {
-      // Is producer
-      let roles = artist.roles.split(", ");
-      roles = roles.map((el) => convertArtistRole(el as VdbArtistRole) || "other");
-      roles = [...new Set<string>(roles)];
-      roles.sort((a, b) => {
-        let aIdx = orderRolePriority.findIndex((val) => val === a);
-        let bIdx = orderRolePriority.findIndex((val) => val === b);
-        return aIdx - bIdx;
-      });
-      producers.push({ name: addName, role: roles.join(", ") });
+
+      // Do not add the vocalist to the producers box if the vocalist only has one role, i.e. "Vocalist", listed
+      if (artistCategories.length === 1) {
+        continue;
+      }
     }
+
+    // Is producer
+    let roles = artist.roles.split(", ");
+    roles = roles.map((el) => convertArtistRole(el as VdbArtistRole) || "other");
+    roles = [...new Set<string>(roles)];
+    roles.sort((a, b) => {
+      let aIdx = orderRolePriority.findIndex((val) => val === a);
+      let bIdx = orderRolePriority.findIndex((val) => val === b);
+      return aIdx - bIdx;
+    });
+    producers.push({ name: addName, role: roles.join(", ") });
   }
 
   let producersString: string = "";

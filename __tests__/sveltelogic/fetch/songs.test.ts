@@ -290,4 +290,93 @@ describe("fetchDataFromVocaDb - songs", () => {
       `https://vocadb.net/api/songs/276852?fields=Artists%2CNames%2CPVs%2CWebLinks%2CCultureCodes&lang=English&origin=${process.env.VITE_REFER_FROM_ORIGIN}`,
     );
   });
+
+  test("case 3", async () => {
+    const json = readFileSync(resolve(__dirname, "./testDataVdbSong3.json"), {
+      encoding: "utf-8",
+      flag: "r",
+    });
+    const fetchMock = vi.fn().mockResolvedValue(new Response(json));
+
+    vi.stubGlobal("fetch", fetchMock);
+
+    const entity = await fetchDataFromVocaDb("https://vocadb.net/S/380955");
+    const expected = {
+      aiCwState: ENUM_AI_WARNING_TYPE.none,
+      aiWarningText1: "",
+      aiWarningText2: "",
+      cwState: ENUM_CW_STATES.noWarnings,
+      cwText: "",
+      hasEpilepsyWarning: false,
+      languages: mapLanguages("Japanese"),
+      isoLangCode: "",
+      origTitle: "ハレイロノート",
+      altChTitle: "",
+      altChIsTraditional: true,
+      romTitle: "Hareiro note",
+      engTitle: "",
+      titleIsOfficiallyTranslated: false,
+      uploadDateRaw: "2022-01-23",
+      isAlbumOnly: false,
+      isUnavailable: false,
+      singers: "Reta and [[Fιφne]]\n<small>[[Kasane Teto (UTAU)]]</small>",
+      producers: "Reta (music, lyrics, arrangement, vocalist)\nぽけべる (illustration)",
+      description: "",
+      translator: "",
+      isOfficialTranslation: false,
+      categoriesRaw: "",
+      playLinks: [
+        new PlayLink({
+          site: "Niconico",
+          url: "https://www.nicovideo.jp/watch/sm39937783",
+          isReprint: false,
+          isAutogen: false,
+          isDeleted: true,
+        }),
+        new PlayLink({
+          site: "YouTube",
+          url: "https://www.youtube.com/watch?v=m544PqWvnwY",
+          isReprint: false,
+          isAutogen: false,
+          isDeleted: false,
+        }),
+      ],
+      extLinks: [
+        new ExternalLink({
+          url: "https://vocadb.net/S/380955",
+          description: "VocaDB",
+          isOfficial: false,
+        }),
+        new ExternalLink({
+          url: "https://w.atwiki.jp/hmiku/pages/61165.html",
+          description: "Hatsune Miku Wiki",
+          isOfficial: false,
+        }),
+        new ExternalLink({
+          url: "https://w.atwiki.jp/utauuuta/pages/5381.html",
+          description: "UTAU Wiki (JP)",
+          isOfficial: false,
+        }),
+      ],
+      images: [
+        {
+          src: "https://i.ytimg.com/vi/m544PqWvnwY/maxresdefault.jpg",
+          type: ENUM_IMAGE_EMBED_SOURCE_TYPE.yt,
+          alt: "YouTube thumbnail",
+        },
+      ],
+    };
+
+    expect(entity).toMatchObject(expected);
+    expect(entity.playLinks.map((el) => el.toJSON())).toEqual(
+      expected.playLinks.map((el) => el.toJSON()),
+    );
+    expect(entity.extLinks.map((el) => el.toJSON())).toEqual(
+      expected.extLinks.map((el) => el.toJSON()),
+    );
+
+    expect(fetchMock).toHaveBeenCalledWith(
+      `https://vocadb.net/api/songs/380955?fields=Artists%2CNames%2CPVs%2CWebLinks%2CCultureCodes&lang=English&origin=${process.env.VITE_REFER_FROM_ORIGIN}`,
+    );
+  });
 });
