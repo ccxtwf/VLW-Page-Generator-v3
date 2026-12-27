@@ -34,7 +34,7 @@ describe("test sanitizeHtml", () => {
     },
     {
       i: "<nowiki />\n* Item 1",
-      o: "<span>\n* Item 1</span>",
+      o: "<span></span>\n* Item 1",
     },
   ])("sanitizeHtml - expected cases", ({ i, o }) => {
     expect(sanitizeHtml(i)).toBe(o);
@@ -48,6 +48,14 @@ describe("test sanitizeHtml", () => {
     {
       i: 'lorem ipsum wikitext<ref name=":0"/>',
       o: 'lorem ipsum wikitext<span class="ref"></span>',
+    },
+    {
+      i: 'lorem ipsum<ref name=":0"/> dolor sit amet',
+      o: 'lorem ipsum<span class="ref"></span> dolor sit amet',
+    },
+    {
+      i: 'lorem ipsum<ref name=":0"/> dolor sit amet<ref name=":0"/>',
+      o: 'lorem ipsum<span class="ref"></span> dolor sit amet<span class="ref"></span>',
     },
   ])("sanitizeHtml - ref", ({ i, o }) => {
     expect(sanitizeHtml(i)).toBe(o);

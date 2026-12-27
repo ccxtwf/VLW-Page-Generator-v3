@@ -69,6 +69,8 @@ const allowedClasses = {
   "*": [/^[a-zA-Z0-9 \-_]+$/],
 };
 
+const selfClosing = ["br", "hr"];
+
 const allowedStyles = (() => {
   /**
    * These helpers are written with the assistance of ChatGPT under the following prompts:
@@ -205,7 +207,7 @@ export function sanitizeHtml(s: string) {
     allowedAttributes,
     allowedClasses,
     allowedStyles,
-    selfClosing: ["br", "nowiki", "ref"],
+    selfClosing,
     disallowedTagsMode: "escape",
     allowedSchemes: false,
     allowedSchemesByTag: {},
@@ -219,6 +221,10 @@ export function sanitizeHtml(s: string) {
           class: "ref",
         },
       }),
+    },
+    parser: {
+      xmlMode: false,
+      recognizeSelfClosing: true,
     },
   });
 }
